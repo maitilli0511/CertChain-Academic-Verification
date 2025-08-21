@@ -1,6 +1,6 @@
-**CertChain – Blockchain-Based Academic Certificate Verification
-Overview
-**
+**CertChain – Blockchain-Based Academic Certificate Verification**
+
+**Overview**
 Fake academic certificates are a growing challenge in today’s world. Students often struggle to prove the authenticity of their qualifications, while employers and universities spend time and resources verifying them manually.
 
 CertChain is a Python-based mini-project that demonstrates how blockchain technology can solve this problem. By storing certificates on an immutable blockchain, CertChain ensures that:
